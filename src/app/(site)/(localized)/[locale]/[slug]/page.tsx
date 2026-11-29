@@ -13,6 +13,9 @@ import ExecutiveCoachingPage, {
 } from "@/components/views/executive-coaching-page";
 import { GeneralTerms } from "@/components/views/general-terms-page";
 import { PrivacyPolicy } from "@/components/views/privacy-policy-page";
+import SwimAnalysisPage, {
+  getSwimAnalysisMetadata,
+} from "@/components/views/swim-analysis-page";
 
 type RouteParams = { locale: string; slug: string };
 
@@ -58,6 +61,9 @@ export async function generateMetadata(
   if (pageType === "executive-coaching") {
     return getExecutiveCoachingMetadata(locale);
   }
+  if (pageType === "swim-analysis") {
+    return getSwimAnalysisMetadata(locale, parent);
+  }
 
   const t = getTranslations(locale);
   const txt = pageType === "general-terms" ? t.generalTerms : t.privacyPolicy;
@@ -91,6 +97,10 @@ export default async function LocalizedPage({ params }: Props) {
   }
 
   const t = getTranslations(locale);
+
+  if (pageType === "swim-analysis") {
+    return <SwimAnalysisPage locale={locale} />;
+  }
 
   if (pageType === "general-terms") {
     return <GeneralTerms translations={{ generalTerms: t.generalTerms }} />;

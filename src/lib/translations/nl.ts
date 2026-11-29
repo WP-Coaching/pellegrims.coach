@@ -1,6 +1,86 @@
 import { ATHLETE_COUNTS } from "@/lib/constants";
 
 export const nl = {
+  swimAnalysis: {
+    meta: {
+      title: "Videozwemanalyse | Ward Pellegrims Coaching",
+      description:
+        "Ontvang persoonlijke feedback op je borstcrawl van zwem- en triatloncoach Ward Pellegrims. Stuur 2 à 3 korte video's en ontvang binnen 3 werkdagen een visueel analyserapport als pdf.",
+    },
+    label: "Persoonlijke coaching, waar je ook zwemt",
+    title: "Zwem sneller met minder moeite — persoonlijke videozwemanalyse",
+    description:
+      "Krijg persoonlijke feedback op je zwemtechniek van coach Ward Pellegrims, zonder een afspraak in het zwembad. Film 2 à 3 korte video's met je smartphone en ontvang binnen 3 werkdagen een persoonlijk visueel analyserapport.",
+    cta: "Boek je zwemanalyse — $89",
+    unavailable: "Boeken is momenteel niet mogelijk. Neem contact op via",
+    promo:
+      "Volg je een van onze TrainingPeaks-zwemschema's? Gebruik de promotiecode TPPLAN bij het afrekenen voor $20 korting.",
+    imageAlt: "Zijaanzicht onder water van een zwemmer die borstcrawl zwemt",
+    benefitsTitle: "Wat je krijgt",
+    benefits: [
+      {
+        title: "Visueel analyserapport (pdf met annotaties)",
+        description:
+          "Beelden met annotaties, frame per frame, over je lichaamshouding, handinsteek, hoge elleboog tijdens de catch, beenslag en ademhaling.",
+      },
+      {
+        title: "Je 3 belangrijkste aandachtspunten",
+        description:
+          "Heldere, praktische verbeterpunten: de drie aanpassingen die je helpen je tempo per 100 meter te verbeteren.",
+      },
+      {
+        title: "Oefeningen op maat",
+        description:
+          "Concrete oefeningen afgestemd op jouw zwemslag en geïntegreerd in onze TrainingPeaks-zwemschema's voor 70.3 van 12 en 18 weken.",
+      },
+    ],
+    stepsTitle: "Zo werkt het",
+    steps: {
+      book: {
+        title: "Boek en betaal",
+        description: "Reken in 30 seconden af via Stripe.",
+      },
+      film: {
+        title: "Film 2 à 3 korte video's",
+        description:
+          "Film met een smartphone vanaf de zwembadkant (15–25 seconden per hoek: voor- en zijaanzicht) en stuur de video's naar",
+      },
+      report: {
+        title: "Ontvang je rapport",
+        description:
+          "Binnen 3 werkdagen nadat we je video's ontvangen, krijg je je persoonlijke pdf-analyserapport met annotaties en een checklist met oefeningen voor aan het zwembad.",
+      },
+    },
+    guidelinesTitle: "Filmrichtlijnen",
+    guidelinesDescription:
+      "Film 2 à 3 video's van elk 15–25 seconden, bij voorkeur aan 60 beelden per seconde.",
+    guidelines: [
+      {
+        title: "Vooraanzicht",
+        description:
+          "Zwem 15–20 meter recht naar de camera toe, zodat je handinsteek, eventuele kruisbeweging en de houding van je hoofd en ademhaling zichtbaar zijn.",
+      },
+      {
+        title: "Zijaanzicht",
+        description:
+          "Film vanaf de zwembadkant terwijl je meeloopt, of gebruik een onderwatercamera, zodat je lichaamshouding, catch en beenslag zichtbaar zijn.",
+      },
+      {
+        title: "Tempo",
+        description:
+          "Zwem op je normale 70.3- of aerobe tempo, niet op sprintsnelheid.",
+      },
+    ],
+    delivery: {
+      title: "Versturen",
+      description:
+        "Stuur je video's via Google Drive, iCloud of WeTransfer samen met je volledige naam naar",
+    },
+    closingTitle: "Klaar om je zwemslag te verbeteren?",
+    closingDescription:
+      "Ontvang persoonlijke feedback en een helder plan voor je volgende zwemsessie.",
+  },
+
   // Meta data
   meta: {
     title: "Ward Pellegrims Coaching",
@@ -17,6 +97,7 @@ export const nl = {
     projects: "Projecten",
     contact: "Contact",
     groupTraining: "Groepen",
+    swimAnalysis: "Zwemanalyse",
     executiveCoaching: "Voor Ondernemers",
   },
 

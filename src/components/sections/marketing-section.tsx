@@ -49,6 +49,7 @@ type MarketingHeroProps = {
   action: ReactNode;
   actionNote?: string;
   media: ReactNode;
+  mediaSize?: "default" | "large";
 };
 
 export function MarketingHero({
@@ -58,6 +59,7 @@ export function MarketingHero({
   action,
   actionNote,
   media,
+  mediaSize,
 }: MarketingHeroProps) {
   const headingId = useId();
 
@@ -68,7 +70,7 @@ export function MarketingHero({
       padding="hero"
       variant="darkGradient"
     >
-      <SectionLayout variant="media" secondary={media}>
+      <SectionLayout variant="media" secondary={media} mediaSize={mediaSize}>
         <SectionIntro
           variant="hero"
           headingId={headingId}

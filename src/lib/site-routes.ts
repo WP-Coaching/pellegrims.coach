@@ -1,11 +1,13 @@
 import type { Locale } from "./i18n";
 
-type LocalizedPage = "executive-coaching" | "general-terms" | "privacy-policy";
+type LocalizedPage =
+  "executive-coaching" | "general-terms" | "privacy-policy" | "swim-analysis";
 
 export const localizedPageSlugs: Record<
   LocalizedPage,
   Record<Locale, string>
 > = {
+  "swim-analysis": { en: "swim-analysis", nl: "zwemanalyse" },
   "executive-coaching": {
     en: "executive-coaching",
     nl: "ondernemers",

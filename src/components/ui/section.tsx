@@ -112,10 +112,12 @@ export function SectionLayout({
   variant = "stack",
   children,
   secondary,
+  mediaSize = "default",
 }: {
   variant?: SectionLayoutVariant;
   children: ReactNode;
   secondary?: ReactNode;
+  mediaSize?: "default" | "large";
 }) {
   return (
     <Grid {...sectionLayouts[variant]}>
@@ -127,7 +129,9 @@ export function SectionLayout({
           className={cn(
             variant === "wideContent" && "md:col-span-2",
             variant === "media" &&
-              "w-full max-w-52 sm:max-w-64 md:justify-self-end lg:max-w-72"
+              (mediaSize === "large"
+                ? "w-full max-w-80 sm:max-w-96 md:justify-self-end"
+                : "w-full max-w-52 sm:max-w-64 md:justify-self-end lg:max-w-72")
           )}
         >
           {secondary}
