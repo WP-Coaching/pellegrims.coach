@@ -72,7 +72,7 @@ export default defineConfig({
   /* Run your local dev server before starting the tests */
   webServer: {
     command:
-      'bash -lc \'set -euo pipefail; trap "rm -f e2e-test.db*" EXIT; rm -f e2e-test.db*; export PAYLOAD_ENV=test PAYLOAD_ADMIN_EMAIL=test@example.com PAYLOAD_ADMIN_PASSWORD=test DATABASE_URI="file:${PWD}/e2e-test.db"; npm run migrate && npm run build && PORT=3005 npm start\'',
+      'bash -lc \'set -euo pipefail; trap "rm -f e2e-test.db*" EXIT; rm -f e2e-test.db*; export SWIM_ANALYSIS_STRIPE_PAYMENT_LINK=https://example.com/swim-checkout PAYLOAD_ENV=test PAYLOAD_ADMIN_EMAIL=test@example.com PAYLOAD_ADMIN_PASSWORD=test DATABASE_URI="file:${PWD}/e2e-test.db"; npm run migrate && npm run build && PORT=3005 npm start\'',
     url: "http://localhost:3005",
     timeout: 180000,
     reuseExistingServer: false,

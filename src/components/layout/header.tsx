@@ -71,6 +71,10 @@ export default function AppHeader({ locale, t }: Props) {
     { key: "coaching", section: "coaching" },
     { key: "groupTraining", section: "groups" },
     {
+      key: "swimAnalysis",
+      href: getLocalizedPagePath("swim-analysis", locale),
+    },
+    {
       key: "executiveCoaching",
       href: getLocalizedPagePath("executive-coaching", locale),
     },

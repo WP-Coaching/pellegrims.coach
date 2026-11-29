@@ -1,6 +1,86 @@
 import { ATHLETE_COUNTS } from "@/lib/constants";
 
 export const en = {
+  swimAnalysis: {
+    meta: {
+      title: "Video Swim Analysis | Ward Pellegrims Coaching",
+      description:
+        "Get 1-on-1 freestyle stroke feedback from Triathlon & Swim Coach Ward Pellegrims. Upload 2-3 short clips and receive a personalized visual stroke report (annotated PDF) within 3 business days.",
+    },
+    label: "Personal coaching, wherever you swim",
+    title: "Swim Faster with Less Effort — Personal Video Swim Analysis",
+    description:
+      "Get expert 1-on-1 stroke feedback from Coach Ward Pellegrims without booking pool time. Film 2–3 short smartphone clips and receive a personalized visual stroke report within 3 business days.",
+    cta: "Book Your Swim Analysis — $89",
+    unavailable: "Booking is currently unavailable. Please contact",
+    promo:
+      "Following one of our TrainingPeaks Swim Plans? Use promo code TPPLAN at checkout for $20 off.",
+    imageAlt: "Underwater side view of a swimmer doing freestyle",
+    benefitsTitle: "What You Get",
+    benefits: [
+      {
+        title: "Visual Stroke Report (Annotated PDF)",
+        description:
+          "Frame-by-frame annotated screenshots analyzing your body position, hand entry, high-elbow catch, kick timing, and breathing mechanics.",
+      },
+      {
+        title: "Your Top 3 Priorities",
+        description:
+          "Clear, actionable fixes—no information overload, just the 3 changes that will help improve your 100m pace.",
+      },
+      {
+        title: "Custom Drill Prescription",
+        description:
+          "Exact drills matched to your stroke and integrated with our 12-week & 18-week 70.3 TrainingPeaks swim plans.",
+      },
+    ],
+    stepsTitle: "How It Works",
+    steps: {
+      book: {
+        title: "Book & Pay",
+        description: "Complete checkout via Stripe in 30 seconds.",
+      },
+      film: {
+        title: "Film 2–3 Short Clips",
+        description:
+          "Use any smartphone from the pool deck (15–25 seconds per angle: front view and side view) and send them to",
+      },
+      report: {
+        title: "Receive Your Report",
+        description:
+          "Within 3 business days after we receive your clips, you receive your personalized annotated PDF stroke report and poolside drill checklist.",
+      },
+    },
+    guidelinesTitle: "Filming Guidelines",
+    guidelinesDescription:
+      "Film 2–3 clips of 15–25 seconds each. 60fps is preferred.",
+    guidelines: [
+      {
+        title: "Front View",
+        description:
+          "Swim 15–20m directly toward the camera to show hand entry, crossover, and head and breathing alignment.",
+      },
+      {
+        title: "Side View",
+        description:
+          "Film from the pool deck walking alongside you, or use an underwater action camera, at a steady pace to show body position, catch, and kick.",
+      },
+      {
+        title: "Pace",
+        description:
+          "Swim at your normal 70.3 / aerobic pace, not an all-out sprint.",
+      },
+    ],
+    delivery: {
+      title: "Delivery",
+      description:
+        "Send your clips via Google Drive, iCloud link, or WeTransfer with your full name to",
+    },
+    closingTitle: "Ready to improve your stroke?",
+    closingDescription:
+      "Get personal feedback and a clear plan for your next swim.",
+  },
+
   // Meta data
   meta: {
     title: "Ward Pellegrims Coaching",
@@ -17,6 +97,7 @@ export const en = {
     projects: "Projects",
     contact: "Contact",
     groupTraining: "Groups",
+    swimAnalysis: "Swim Analysis",
     executiveCoaching: "Executive Coaching",
   },
 
