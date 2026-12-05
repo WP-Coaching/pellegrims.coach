@@ -72,10 +72,12 @@ export default defineConfig({
   /* Run your local dev server before starting the tests */
   webServer: {
     command:
-      'bash -lc \'set -euo pipefail; trap "rm -f e2e-test.db*" EXIT; rm -f e2e-test.db*; export SWIM_ANALYSIS_STRIPE_PAYMENT_LINK=https://example.com/swim-checkout PAYLOAD_ENV=test PAYLOAD_ADMIN_EMAIL=test@example.com PAYLOAD_ADMIN_PASSWORD=test DATABASE_URI="file:${PWD}/e2e-test.db"; npm run migrate && npm run build && PORT=3005 npm start\'',
+      'bash -lc \'set -euo pipefail; trap "rm -f e2e-test.db*" EXIT; rm -f e2e-test.db*; export SWIM_ANALYSIS_STRIPE_PAYMENT_LINK=https://example.com/swim-checkout PAYLOAD_ENV=test PAYLOAD_ADMIN_EMAIL=test@example.com PAYLOAD_ADMIN_PASSWORD=test DATABASE_URI="file:${PWD}/e2e-test.db"; npm run migrate && npm run build && if [ "${E2E_COVERAGE:-}" = 1 ]; then NODE_OPTIONS="--require=$PWD/scripts/e2e-coverage-flush.cjs" PORT=3005 npm start; else PORT=3005 npm start; fi\'',
+
     url: "http://localhost:3005",
-    timeout: 180000,
+    timeout: process.env.E2E_COVERAGE ? 360000 : 180000,
     reuseExistingServer: false,
+    gracefulShutdown: { signal: "SIGTERM", timeout: 15000 },
     stdout: "ignore",
     stderr: "pipe",
   },

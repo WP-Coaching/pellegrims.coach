@@ -29,7 +29,16 @@ const nextConfig: NextConfig = {
     optimizePackageImports: ["framer-motion"],
     useTypeScriptCli: true,
   },
-  webpack: (webpackConfig) => {
+  webpack: (webpackConfig, { isServer }) => {
+    if (isServer && process.env.E2E_COVERAGE === "1") {
+      webpackConfig.module.rules.push({
+        test: /\.[jt]sx?$/,
+        include: `${process.cwd()}/src`,
+        exclude: [/\/src\/migrations\//, /\/src\/scripts\//],
+        enforce: "post",
+        use: [{ loader: `${process.cwd()}/scripts/coverage-loader.cjs` }],
+      });
+    }
     webpackConfig.resolve.extensionAlias = {
       ".cjs": [".cts", ".cjs"],
       ".js": [".ts", ".tsx", ".js", ".jsx"],
