@@ -16,10 +16,11 @@ test("opens executive coaching from the menu and switches between translations",
   await expect(page).toHaveTitle(
     "Executive Performance Coaching voor Ondernemers | pellegrims.coach"
   );
-  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
-    "href",
-    "https://www.pellegrims.coach/nl/ondernemers/"
-  );
+  await expect(
+    page.locator(
+      'link[rel="canonical"][href="https://www.pellegrims.coach/nl/ondernemers/"]'
+    )
+  ).toHaveCount(1);
 
   await expect(
     page.getByRole("heading", { name: "Veelgestelde vragen" })

@@ -11,8 +11,8 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   retries: process.env.CI ? 2 : 0,
-  /* SQLite-backed Payload admin pages are serialized on CI for stability. */
-  workers: process.env.CI ? 1 : undefined,
+  /* Keep the browser suite parallel; serialize the two SQLite write projects below. */
+  workers: process.env.CI ? 4 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: "html",
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -39,23 +39,38 @@ export default defineConfig({
       name: "chromium",
       use: { ...devices["Desktop Chrome"] },
       testMatch: /tests\/frontend\/.*\.spec\.ts/,
+      testIgnore: /group-trainings-admin-flow\.spec\.ts/,
+      dependencies: ["admin-chromium"],
+    },
+    {
+      name: "group-training-flow",
+      use: { ...devices["Desktop Chrome"] },
+      testMatch: /tests\/frontend\/group-trainings-admin-flow\.spec\.ts/,
+      dependencies: ["chromium"],
+      workers: 1,
     },
     {
       name: "firefox",
       use: { ...devices["Desktop Firefox"] },
-      testMatch: /tests\/frontend\/.*\.spec\.ts/,
+      testMatch:
+        /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
+      dependencies: ["group-training-flow"],
     },
 
     {
       name: "webkit",
       use: { ...devices["Desktop Safari"] },
       testMatch: /tests\/frontend\/.*\.spec\.ts/,
+      testIgnore: /group-trainings-admin-flow\.spec\.ts/,
+      dependencies: ["group-training-flow"],
     },
 
     {
       name: "Mobile Chrome",
       use: { ...devices["Pixel 5"] },
-      testMatch: /tests\/frontend\/.*\.spec\.ts/,
+      testMatch:
+        /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
+      dependencies: ["group-training-flow"],
     },
     {
       name: "Mobile Safari",
@@ -65,7 +80,9 @@ export default defineConfig({
         navigationTimeout: 60000, // Longer navigation timeout
       },
       retries: process.env.CI ? 2 : 1,
-      testMatch: /tests\/frontend\/.*\.spec\.ts/,
+      testMatch:
+        /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
+      dependencies: ["group-training-flow"],
     },
   ],
 
