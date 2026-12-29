@@ -412,7 +412,7 @@ export const en = {
         "Learn how Ward Pellegrims processes personal data collected through the website, contact form, and Stripe payments in accordance with GDPR.",
     },
     title: "Privacy Policy",
-    lastUpdated: "Last updated: 7 October 2025",
+    lastUpdated: "Last updated: 28 December 2026",
     intro:
       "We respect your privacy and process personal data in line with the General Data Protection Regulation (GDPR) and Belgian data protection laws. This privacy policy explains which personal data we collect, why we collect it, how we use it and the rights you have.",
     controller: {
@@ -443,6 +443,11 @@ export const en = {
             "Our hosting provider (Vercel) automatically stores limited log data when you visit our website, including IP address, browser type and basic device information. This data is used to ensure the security and reliability of the website.",
         },
         {
+          title: "Garmin Connect data",
+          description:
+            "When you voluntarily and explicitly connect your Garmin Connect account through OAuth 2.0, we process only the following data for personal sports coaching: activity data (duration, distance, pace, heart rate, power, cadence, elevation profile and laps), recovery data (total sleep, sleep stages, HRV and resting heart rate), and structured training sessions prepared by your coach and sent to your Garmin device.",
+        },
+        {
           title: "Cookies and website analytics",
           description:
             "Our website uses strictly necessary technical cookies to ensure basic functionality. We do not currently use analytics or marketing cookies. Should this change in the future, this privacy policy will be updated and your consent will be requested where required.",
@@ -457,6 +462,7 @@ export const en = {
         "Maintaining the security and availability of our website and preventing fraud or abuse.",
         "Complying with legal obligations, such as accounting and tax requirements.",
         "With your prior consent: sending newsletters and marketing communications about our services, training sessions and events.",
+        "With your explicit consent: analysing your Garmin activity and recovery data to adjust your training load responsibly and sending planned training sessions to your Garmin device.",
       ],
     },
     legalBases: {
@@ -466,6 +472,7 @@ export const en = {
         "Legal obligations under Belgian law (for example retention of invoices and accounting records).",
         "Legitimate interest in running a secure and reliable website and protecting our services against misuse.",
         "Consent when required, such as when you voluntarily provide information via the contact form.",
+        "Your explicit consent to connect and process Garmin Connect data. You can withdraw this consent at any time by disconnecting the account.",
       ],
     },
     thirdParties: {
@@ -476,6 +483,8 @@ export const en = {
         "EmailJS PTE. LTD. (Singapore) delivers contact form messages to our email inbox. EmailJS acts as our processor and stores the content of the submissions so that we can respond to you.",
         "Stripe Payments Europe, Limited (Ireland) processes payments securely and may transfer data to Stripe, Inc. in the United States under approved safeguards.",
         "Vercel Inc. (United States) hosts our website and stores server logs in the EU and US for security and performance purposes.",
+        "Garmin Connect provides the Garmin data you make available after connecting your account. We use that data only for the coaching purposes described above.",
+        "Garmin data is never sold, rented, shared with advertisers, or used to train, evaluate or improve external AI models. If optional AI assistance is offered in the future, it will only be used with your explicit prior consent, which you can withdraw at any time.",
         "Professional advisers or authorities when this is required to comply with legal obligations, enforce agreements or defend legal claims.",
       ],
     },
@@ -506,6 +515,7 @@ export const en = {
         "Data portability for information you have provided to us (right to data portability).",
         "Object to processing based on legitimate interests.",
         "Withdraw consent where processing relies on your consent.",
+        "You can disconnect your Garmin account at any time through your Garmin Connect account settings or your WPC profile. To access, correct, export or fully delete your data, email privacy@pellegrims.coach.",
         "Lodge a complaint with the Data Protection Authority if you believe we are not processing your personal data correctly.",
       ],
     },
