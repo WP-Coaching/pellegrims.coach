@@ -32,7 +32,7 @@ test.describe("Admin + Frontend Group Trainings Flow", () => {
     page,
   }, testInfo) => {
     test.skip(
-      testInfo.project.name !== "chromium",
+      testInfo.project.name !== "group-training-flow",
       "Run this cross-flow test once on desktop Chromium."
     );
 
