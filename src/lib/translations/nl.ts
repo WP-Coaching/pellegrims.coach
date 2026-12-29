@@ -411,7 +411,7 @@ export const nl = {
         "Ontdek hoe Ward Pellegrims persoonsgegevens verwerkt die via de website, het contactformulier en Stripe-betalingen worden verzameld, volledig in lijn met de GDPR.",
     },
     title: "Privacyverklaring",
-    lastUpdated: "Laatst bijgewerkt: 7 oktober 2025",
+    lastUpdated: "Laatst bijgewerkt: 28 december 2026",
     intro:
       "Wij respecteren uw privacy en verwerken persoonsgegevens in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG/GDPR) en de Belgische privacywetgeving. In deze privacyverklaring leggen we uit welke gegevens we verzamelen, waarom we dit doen, hoe we ze gebruiken en welke rechten u heeft.",
     controller: {
@@ -442,6 +442,11 @@ export const nl = {
             "Onze hostingprovider (Vercel) slaat automatisch beperkte loggegevens op wanneer u onze website bezoekt, waaronder IP-adres, browsertype en basisinformatie over uw toestel. Deze gegevens worden gebruikt om de veiligheid en betrouwbaarheid van de website te waarborgen.",
         },
         {
+          title: "Garmin Connect-gegevens",
+          description:
+            "Wanneer u vrijwillig en uitdrukkelijk uw Garmin Connect-account koppelt via OAuth 2.0, verwerken we voor persoonlijke sportbegeleiding uitsluitend deze gegevens: activiteitsgegevens (duur, afstand, tempo, hartslag, vermogen, cadans, hoogteprofiel en rondes), herstelgegevens (totale slaapduur, slaapfasen, HRV en rusthartslag) en geplande trainingen die uw coach opstelt en naar uw Garmin-toestel verzendt.",
+        },
+        {
           title: "Cookies en website-analyse",
           description:
             "Onze website maakt gebruik van strikt noodzakelijke technische cookies om de basisfunctionaliteit te waarborgen. We gebruiken momenteel geen analytische of marketing cookies. Mocht dit in de toekomst wijzigen, dan wordt deze privacyverklaring hierop aangepast en wordt uw toestemming gevraagd waar nodig.",
@@ -456,6 +461,7 @@ export const nl = {
         "De veiligheid en beschikbaarheid van onze website waarborgen en misbruik voorkomen.",
         "Voldoen aan wettelijke verplichtingen, zoals boekhoudkundige en fiscale vereisten.",
         "Met uw voorafgaande toestemming: nieuwsbrieven en marketingcommunicatie verzenden over onze diensten, trainingen en evenementen.",
+        "Met uw uitdrukkelijke toestemming: uw Garmin-activiteits- en herstelgegevens analyseren om uw trainingsbelasting verantwoord af te stemmen en geplande trainingen naar uw Garmin-toestel te verzenden.",
       ],
     },
     legalBases: {
@@ -465,6 +471,7 @@ export const nl = {
         "Wettelijke verplichtingen onder de Belgische wetgeving (bijvoorbeeld het bewaren van facturen en boekhoudkundige stukken).",
         "Gerechtvaardigd belang om een veilige en betrouwbare website te exploiteren en onze diensten tegen misbruik te beschermen.",
         "Toestemming waar nodig, bijvoorbeeld wanneer u vrijwillig informatie doorgeeft via het contactformulier.",
+        "Uw uitdrukkelijke toestemming voor het koppelen en verwerken van Garmin Connect-gegevens. U kan deze toestemming op elk moment intrekken door de koppeling te verbreken.",
       ],
     },
     thirdParties: {
@@ -475,6 +482,8 @@ export const nl = {
         "EmailJS PTE. LTD. (Singapore) bezorgt de berichten van het contactformulier aan onze mailbox. EmailJS treedt op als verwerker en bewaart de inhoud van de inzendingen zodat we u kunnen antwoorden.",
         "Stripe Payments Europe, Limited (Ierland) verwerkt betalingen veilig en kan gegevens doorgeven aan Stripe, Inc. in de Verenigde Staten onder goedgekeurde waarborgen.",
         "Vercel Inc. (Verenigde Staten) host onze website en bewaart serverlogs in de EU en de VS voor veiligheids- en performancedoeleinden.",
+        "Garmin Connect levert de Garmin-gegevens die u na het koppelen van uw account beschikbaar stelt. We gebruiken die gegevens alleen voor de hierboven beschreven sportbegeleiding.",
+        "Garmin-gegevens worden nooit verkocht, verhuurd, gedeeld met adverteerders of gebruikt om externe AI-modellen te trainen, evalueren of verbeteren. Als we later optionele AI-ondersteuning aanbieden, gebeurt dat alleen na uw voorafgaande uitdrukkelijke toestemming; u kan die toestemming op elk moment intrekken.",
         "Professionele adviseurs of overheidsinstanties wanneer dit nodig is om aan wettelijke verplichtingen te voldoen, overeenkomsten af te dwingen of juridische claims te verdedigen.",
       ],
     },
@@ -505,6 +514,7 @@ export const nl = {
         "Overdracht van de gegevens die u aan ons hebt verstrekt (recht op gegevensoverdraagbaarheid).",
         "Bezwaar tegen verwerking op basis van ons gerechtvaardigd belang.",
         "Intrekking van toestemming wanneer de verwerking op uw toestemming is gebaseerd.",
+        "U kan uw Garmin-accountkoppeling op elk moment verbreken via uw Garmin Connect-accountinstellingen of uw WPC-profiel. Voor inzage, correctie, export of volledige verwijdering van uw gegevens kan u mailen naar privacy@pellegrims.coach.",
         "Een klacht indienen bij de Gegevensbeschermingsautoriteit als u van mening bent dat we uw persoonsgegevens niet correct verwerken.",
       ],
     },
