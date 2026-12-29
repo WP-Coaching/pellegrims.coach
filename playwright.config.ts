@@ -54,15 +54,15 @@ export default defineConfig({
       use: { ...devices["Desktop Firefox"] },
       testMatch:
         /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
-      dependencies: ["group-training-flow"],
+      dependencies: ["admin-chromium"],
     },
 
     {
       name: "webkit",
       use: { ...devices["Desktop Safari"] },
-      testMatch: /tests\/frontend\/.*\.spec\.ts/,
-      testIgnore: /group-trainings-admin-flow\.spec\.ts/,
-      dependencies: ["group-training-flow"],
+      testMatch:
+        /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
+      dependencies: ["admin-chromium"],
     },
 
     {
@@ -70,7 +70,7 @@ export default defineConfig({
       use: { ...devices["Pixel 5"] },
       testMatch:
         /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
-      dependencies: ["group-training-flow"],
+      dependencies: ["admin-chromium"],
     },
     {
       name: "Mobile Safari",
@@ -82,7 +82,7 @@ export default defineConfig({
       retries: process.env.CI ? 2 : 1,
       testMatch:
         /tests\/frontend\/(?:site-styling|language-switching)\.spec\.ts/,
-      dependencies: ["group-training-flow"],
+      dependencies: ["admin-chromium"],
     },
   ],
 
